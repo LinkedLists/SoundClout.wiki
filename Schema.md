@@ -1,16 +1,16 @@
 My schema
 
 # potential tables
-users
-likes
-follows
-songs
-albums
-playlists
-album-playlist joins table
-song-playlist joins table
-user-follow joins table
-user-playlist joins table
+* users
+* likes
+* follows
+* songs
+* albums
+* playlists
+* album-playlist joins table
+* song-playlist joins table
+* user-follow joins table
+* user-playlist joins table
 
 # `User`
 | column name     | data type | validations               |
