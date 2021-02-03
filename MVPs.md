@@ -5,7 +5,7 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 
-## 3. Song CRUD
+## 3. Tracks CRUD
 * Logged in users can upload tracks
 * Logged in users can upload an image for their track
 * Logged in users can edit or delete tracks they uploaded
