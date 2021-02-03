@@ -10,11 +10,11 @@ My schema
 | `session_token`   | string    | not null, indexed, unique |
 
 ## `Tracks`
-| column name   | data type | validations               |
-|---------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `track_title` | string    | not null, indexed         |
-| `user_id`     | integer   | not null, foreign key     |
+| column name   | data type | validations            |
+|---------------|-----------|------------------------|
+| `id`          | integer   | not null, primary key  |
+| `track_title` | string    | not null, indexed      |
+| `user_id`     | integer   | not null, foreign key  |
 
 ## `Comments`
 | column name   | data type | validations                    |
@@ -26,17 +26,23 @@ My schema
 | `comment_id`  | integer   | foreign key                    |
 
 ## `Playlists`
-| column name      | data type | validations                   |
-|------------------|-----------|-------------------------------|
-| `id`             | integer   | not null, primary key         |
-| `playlist_title` | string    | not null                      |
-| `user_id`        | integer   | not null, indexed foreign key |
-| `track_id`       | integer   | not null, indexed foreign key |
+| column name      | data type | validations                    |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `playlist_title` | string    | not null                       |
+| `user_id`        | integer   | not null, indexed, foreign key |
+
+## `Playlist Joins`
+| column name   | data type | validations                    |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `playlist_id` | string    | not null, indexed, foreign key |
+| `track_id`    | integer   | not null, indexed, foreign key |
 
 ## `Likes`
-| column name      | data type | validations                   |
-|------------------|-----------|-------------------------------|
-| `id`             | integer   | not null, primary key         |
-| `user_id`        | integer   | not null, indexed foreign key |
-| `track_id`       | integer   | not null, indexed foreign key |
+| column name | data type | validations                    |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `user_id`   | integer   | not null, indexed, foreign key |
+| `track_id`  | integer   | not null, indexed, foreign key |
 
