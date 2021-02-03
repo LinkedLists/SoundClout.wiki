@@ -21,6 +21,7 @@
 * Users can delete their comments
 
 ## 6. User pages
-* Users will have their tracks displayed on their users page
+* Users will have their tracks and comments displayed on their users page
+* Users can change their profile picture
 
 ## 7. Production README (04/13/2018, 0.5 days)
