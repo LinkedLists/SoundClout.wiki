@@ -30,7 +30,6 @@
         userId: 2
       },
     },
-  },
     comments: {
       1: {
         id: 1,
@@ -45,6 +44,42 @@
         userId: 3,
         trackId: 21,
         commentId: 33
+      },
+    },
+    likes: {
+      1: {
+        id: 1,
+        userId: 2,
+        trackId: 3
+      },
+      2: {
+        id: 2,
+        userId: 3,
+        trackId: 21
+      },
+    },
+    playlists: {
+      1: {
+        id: 1,
+        title: "my favorite pop music",
+        userId: 3
+      },
+      2: {
+        id: 2,
+        title: "to chill to",
+        userId: 3
+      },
+    },
+    playlistJoins: {
+      1: {
+        id: 1,
+        userId: 3,
+        trackId: 5
+      },
+      2: {
+        id: 2,
+        userId: 5,
+        trackId: 3
       },
     },
   },
