@@ -12,7 +12,7 @@ My schema
 ## `Tracks`
 | column name   | data type | validations               |
 |---------------|-----------|---------------------------|
-| `id1          | integer   | not null, primary key     |
+| `id`          | integer   | not null, primary key     |
 | `track_title` | string    | not null, indexed         |
 | `user_id`     | integer   | not null, foreign key     |
 
