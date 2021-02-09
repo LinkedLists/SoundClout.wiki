@@ -1,6 +1,6 @@
 Welcome to the fsp wiki!
 
-# Design Docs
+## Design Docs
 * [Schema](https://github.com/LinkedLists/fsp/wiki/Schema)
 * [MVPs](https://github.com/LinkedLists/fsp/wiki/MVPs)
 * [Backend](https://github.com/LinkedLists/fsp/wiki/Backend)
