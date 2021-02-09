@@ -1,3 +1,5 @@
+This is app will allow users to upload and share music with each other.
+
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login, and guest/demo login
