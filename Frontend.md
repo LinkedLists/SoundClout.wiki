@@ -1,7 +1,6 @@
 ## Frontend Routes
-+ `/login`
-+ `/signup`
-+ `/playlists` - homepage
++ `/`
++ `/discover` - homepage
 
 
 
